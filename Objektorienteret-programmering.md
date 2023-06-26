@@ -5,8 +5,8 @@ Studieteknik
 2. Eleven bliver introduceret til informationssøgning, motivation, planlægning, metode, 
 rapportskrivning og formidling  
    * Rapportskrivning / Softwareudvikling modeler: Vandfaldmodel, V-vodel og Agile
-GitHub / Wiki – Markdown sprog
-User story, use case, WireFrame, mockup og prototyping
+     * GitHub / Wiki – Markdown sprog
+     * User story, use case, WireFrame, mockup og prototyping
 3. Eleven opnår kompetencer til at håndtere de metodiske krav der stilles på en erhvervsuddannelse, 
 og omsætte disse til korte foredrag, essays og/eller artikler  
    * Formidling udarbejdelse af præsentation indhold/materiale af bogen i gruppearbejde og 
