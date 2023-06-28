@@ -17,4 +17,19 @@
 ***
 
 # Types
-Der er to categorier raferance typer og value typer 
+Der er to kategorier raference typer og value typer. De to kategorier er også delt mellem to yderliger kategorier costum og build-in.
+
+## Reference Typer
+Når en Reference type er instancieted bliver en reference gemt i stacken der referer til et sted i heap.  
+Det betyder i denne situation
+
+```csharp
+var p1 = new Person() { Age = 20; };
+var p2 = p1;
+p2.Age = 10;
+Console.WriteLine(p1.Age);
+```
+
+vil skrive 10 til i stedet for 20 fordi p1 og p2 er referencer på stacken der til det samme sted i heap.
+
+## Value typer
