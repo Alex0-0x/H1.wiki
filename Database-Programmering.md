@@ -12,3 +12,18 @@ sortering, gruppering, filtrering, aggregering, funktioner.
 7. Eleven kan anvende JOIN og SUBQUERIES til at foretage forespørgsler fra flere tabeller.
 8. Eleven kan oprette og slette en database.
 9. Eleven kan oprette Views og begrunde sikkerhedsaspektet.
+
+# Select
+
+```sql
+SELECT colum_name FROM table_name
+```
+# create
+```sql
+CREATE TABLE table_name (
+    column1 datatype,
+    column2 datatype,
+    column3 datatype,
+   ....
+);
+```
