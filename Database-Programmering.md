@@ -1,4 +1,4 @@
-# Målpine
+# Målpind
 ### Overordnet målepind for faget:
 1. Eleven kan udarbejde et avanceret databasedesign, og anvende SQL syntaxen og ORM 
 (Object Relational Mapping) til at opbygge databaser, suppleret af en tilhørende dokumentation.
